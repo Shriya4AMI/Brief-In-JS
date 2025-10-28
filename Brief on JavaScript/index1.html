@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Greeting In JS</title>
+    </head>
+    <body>
+        <button onclick="myfunction()">Click Me</button>
+        <p id="hour"></p>
+        <p id="greet"></p>
+        <script>
+            function myfunction(){
+                var greeting;
+                var time = new Date().getHours();
+                if(time<10){
+                    greeting = "Good Moring";
+                }
+                else if(time<20){
+                    greeting = "Good Evening";
+                }
+                else{
+                    greeting = "Good Night";
+                }
+                document.getElementById("hour").innerHTML = "Current Time Is:" + time;
+                document.getElementById("greet").innerHTML = greeting;
+            }
+        </script>
+    </body>
+</html>
